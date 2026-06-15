@@ -1,0 +1,3 @@
+I am a Python Developer.
+I know Python, OOP, SQL and Data Structures.
+I have created backend projects.
