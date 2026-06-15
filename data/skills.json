@@ -1,0 +1,23 @@
+{
+    "Python Developer": [
+        "python",
+        "fastapi",
+        "flask",
+        "django",
+        "sql",
+        "api",
+        "docker",
+        "git",
+        "postgresql"
+    ],
+
+    "Backend Developer": [
+        "python",
+        "rest api",
+        "database",
+        "sql",
+        "docker",
+        "authentication",
+        "microservices"
+    ]
+}
